@@ -3,6 +3,6 @@
 <p>✨ Especialista em construir ecossistemas digitais e experiências interativas de alta performance, unindo o design visual com animações matemáticas e fluidas (GSAP e Framer Motion).</p>
 <p>🔗 Portfolio: <a href="https://ippod.vercel.app/" target="blank_">ippod.vercel.app</a></p>
 <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/pp-oliveira/" target="_blank">linkedin.com/in/pp-oliveira</a></p>
-<p> 📫 Contato: <a href="mailto:pedro.paulo.dev.127@gmail.com" target="blank_">pedro.paulo.dev.127@gmail.com</a>. </p>
+<p> 📫 Contato: <a href="mailto:pedropaulo127oliveira@gmail.com" target="blank_">pedropaulo127oliveira@gmail.com</a></p>
 
-[![Minhas Habilidades](https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nodejs,figma,git)](https://skillicons.dev)
+[![Minhas Habilidades](https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nodejs,figma,git,vite,swift)](https://skillicons.dev)
